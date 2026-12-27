@@ -1,0 +1,15 @@
+# Credentials, tokens and real analytics exports: never commit
+*凭据*
+*secret*
+*token*
+*.json
+!examples/*.json
+*.xls
+*.xlsx
+
+# Temporary artifacts and local caches
+dist/
+__pycache__/
+*.pyc
+*.tmp
+*.bak
