@@ -1,4 +1,4 @@
-# wechat-analytics-fetch
+# congrong-wechat-analytics-fetch
 
 把「手动去公众号后台下载 Excel、逐篇截图、再整理成复盘表」变成一句自然语言指令：通过浏览器自动化 + 后台原生导出，批量拉取单篇数据明细并汇总成可直接用于复盘的 Markdown / CSV 表。
 
@@ -6,10 +6,10 @@
 
 ## 安装（WorkBuddy）
 
-1. 点击 **Code → Download ZIP** 下载仓库源码（或下载 Release 中提供的 `wechat-analytics-fetch.zip`）并解压；
-2. 把解压出的 `wechat-analytics-fetch/` 目录放到：
-   - 用户级（所有项目可用）：`C:\Users\<你的用户名>\.workbuddy\skills\wechat-analytics-fetch\`（macOS/Linux：`~/.workbuddy/skills/wechat-analytics-fetch/`）
-   - 项目级（随仓库共享）：`<项目>/.workbuddy/skills/wechat-analytics-fetch/`
+1. 点击 **Code → Download ZIP** 下载仓库源码（或下载 Release 中提供的 `congrong-wechat-analytics-fetch.zip`）并解压；
+2. 把解压出的 `congrong-wechat-analytics-fetch/` 目录放到：
+   - 用户级（所有项目可用）：`C:\Users\<你的用户名>\.workbuddy\skills\congrong-wechat-analytics-fetch\`（macOS/Linux：`~/.workbuddy/skills/congrong-wechat-analytics-fetch/`）
+   - 项目级（随仓库共享）：`<项目>/.workbuddy/skills/congrong-wechat-analytics-fetch/`
 3. 如需解析后台导出的真二进制 `.xls`，装一次依赖：`python -m pip install xlrd==2.0.1`；
 4. 在 WorkBuddy 里直接用自然语言提需求，无需记命令。
 
@@ -46,7 +46,7 @@ python scripts/save_dialog_helper.py --dir "<批次目录>/原始" --timeout 600
 ## 目录结构
 
 ```
-wechat-analytics-fetch/
+congrong-wechat-analytics-fetch/
 ├── SKILL.md                        # 触发条件、执行 SOP、口径纪律与异常处理
 ├── references/
 │   └── backend_paths.md            # 后台页面路径、字段清单、指标口径与实测坑

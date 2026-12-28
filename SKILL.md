@@ -1,5 +1,5 @@
 ---
-name: wechat-analytics-fetch
+name: congrong-wechat-analytics-fetch
 description: 通过浏览器自动化一键拉取微信公众号后台数据并汇总成复盘表，替代手动下载 Excel 与截图。This skill should be used when the user asks to 拉取/导出/复盘公众号数据、下载单篇数据明细 Excel、查阅读来源占比/完读率/新增关注/关注转化率/粉丝增长/关键词领取人数，或提到「手动去后台下 Excel 和截图太麻烦」。适用于个人主体订阅号等无法调用官方 datacube 数据接口的账号。
 agent_created: true
 ---
@@ -55,7 +55,7 @@ agent_created: true
      ```bash
      python "<skill目录>/scripts/save_dialog_helper.py" --dir "<批次目录>/原始" --timeout 600 --count 12
      ```
-     安装到 WorkBuddy 用户级技能目录时，`<skill目录>` 为 `~/.workbuddy/skills/wechat-analytics-fetch`。
+     安装到 WorkBuddy 用户级技能目录时，`<skill目录>` 为 `~/.workbuddy/skills/congrong-wechat-analytics-fetch`。
   2. 对列表页收集到的每个 `(msgid, publish_date)`，逐篇调 `mcp__browser__tab_goto` 到 `<详情URL>&download=1`。工具返回 `ERR_FAILED (-2) loading ...` 属**正常现象**（导航被下载取代），不是失败；helper 会自动改写保存路径为批次 `原始/` 并点保存，无需用户介入。
   3. 全部到齐后停掉后台 helper。
   4. 后台给的文件名对长标题可能带 `...` 截断；按导出表第 0 行真实标题＋发表日统一改名 `YYYY-MM-DD_标题.xls`（非法字符换 `_`），再跑 Step 4。
